@@ -1,0 +1,6 @@
+{
+  "name": "AI Video Clipper",
+  "description": "Enterprise AI-powered video clipping platform for extracting viral moments, analyzing requirements, and generating multi-platform clip variations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
